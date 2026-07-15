@@ -15,5 +15,5 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
-  base: '/Vue_week-9/',
+  base: process.env.VERCEL ? '/' : '/Vue_week-9/',
 })
